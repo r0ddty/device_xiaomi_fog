@@ -23,6 +23,7 @@ PRODUCT_MODEL := Redmi 10C
 
 DERPFEST_BUILD_TYPE := Community
 TARGET_FACE_UNLOCK_SUPPORTED := true
+TARGET_SUPPORTS_NOTIFICATION_SUMMARIES := true
 
 # Private keys
 -include vendor/lineage-priv/keys/keys.mk
