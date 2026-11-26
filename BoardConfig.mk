@@ -233,3 +233,6 @@ QC_WIFI_HIDL_FEATURE_DUAL_AP := true
 
 # Inherit from the proprietary version
 include vendor/xiaomi/fog/BoardConfigVendor.mk
+
+# Yeah i dunno that should work
+DEXPREOPT_DISABLED_MODULES += qti-telephony-common

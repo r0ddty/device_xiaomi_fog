@@ -8,4 +8,4 @@ git clone -b sixteen https://github.com/PixelOS-AOSP/hardware_xiaomi hardware/xi
 
 git clone -b lineage-24.0 https://github.com/LineageOS/android_device_lineage_sepolicy device/lineage/sepolicy --depth 1
 
-source ../rbe_d/setup.sh
+#source ../rbe_d/setup.sh
